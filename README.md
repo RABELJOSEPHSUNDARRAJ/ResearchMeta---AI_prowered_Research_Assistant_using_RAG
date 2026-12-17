@@ -1,4 +1,4 @@
-# 📚 ResearchMate – AI-Powered Research Assistant using RAG
+# 📚 ResearchMate – AI-Powered Research Assistant
 
 ## 📌 Project Overview
 ResearchMate is an AI-powered research assistant that helps students and researchers quickly find information from research papers.
